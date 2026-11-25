@@ -3480,5 +3480,33 @@ export const officeLocations: OfficeLocation[] =
     "piso": "5to piso",
     "ubicacion": "Oficina principal",
     "edificio": "Tucumán 360"
+  },
+  {
+    "id": 498,
+    "nombre": "JUZGADO DE CONTROL Y FALTAS N°12",
+    "piso": "-2 ",
+    "ubicacion": "Moplo",
+    "edificio": "Tribunales 2"
+  },
+  {
+    "id": 499,
+    "nombre": "JUZGADO DE CONTROL Y FALTAS N°13",
+    "piso": "-2 ",
+    "ubicacion": "Moplo",
+    "edificio": "Tribunales 2"
+  },
+  {
+    "id": 500,
+    "nombre": "JUZGADO DE CONTROL Y FALTAS N°14",
+    "piso": "-2 ",
+    "ubicacion": "Moplo",
+    "edificio": "Tribunales 2"
+  },
+  {
+    "id": 501,
+    "nombre": "JUZGADO DE EJECUCIÓN PENAL N°2",
+    "piso": "PB",
+    "ubicacion": "Ala Celeste - Segunda oficina a mano",
+    "edificio": "Tribunales 2"
   }
 ]
