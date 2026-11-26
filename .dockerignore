@@ -1,6 +1,13 @@
+.git
 node_modules
 .next
-.vercel
-.git
+out
 .env*
-README.md
+.envrc
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+Dockerfile
+docker-compose.yml
+deploy
