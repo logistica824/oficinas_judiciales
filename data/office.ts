@@ -1259,8 +1259,8 @@ export const officeLocations: OfficeLocation[] =
    "id": 178,
    "nombre": "CENTRO DE GESTION ESTRATEGICA Y ESTADISTICAS (CGEE)",
    "piso": "2",
-   "ubicacion": "T2 - Entrada",
-   "edificio": "Tribunales 2"
+   "ubicacion": "Tucumán 360",
+   "edificio": "Tucumán 360"
  },
  {
    "id": 179,
@@ -3508,5 +3508,12 @@ export const officeLocations: OfficeLocation[] =
     "piso": "PB",
     "ubicacion": "Ala Celeste - Segunda oficina a mano",
     "edificio": "Tribunales 2"
-  }
+  },
+   {
+   "id": 502,
+   "nombre": "OAC - Oficina De Atención Cent. Para El Trat. De Las Causas De Viol.Fliar. ",
+   "piso": "2",
+   "ubicacion": "T2 - Entrada",
+   "edificio": "Tribunales 2"
+ },
 ]
